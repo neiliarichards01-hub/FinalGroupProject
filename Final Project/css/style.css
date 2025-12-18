@@ -1,0 +1,102 @@
+:root{
+  --np-purple:#CC57C7;
+  --np-black:#070A0E;
+  --np-text:#E9E9F1;
+  --np-muted:#070A0E;
+}
+
+html, body { height: 100%; }
+body{
+  background: radial-gradient(900px 500px at 10% 10%, #CC57C7, transparent 55%),
+              radial-gradient(900px 500px at 90% 0%, #CC57C7, transparent 60%),
+              var(--np-black);
+  color: var(--np-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+  background: #070A0E !important;
+  border-bottom: 1px solid #CC57C7;
+  backdrop-filter: blur(10px);
+}
+.brand-glow{
+  color: var(--np-text) !important;
+  letter-spacing: .5px;
+}
+.brand-glow span{ color: var(--np-purple); }
+.nav-link{ color: var(--np-text) !important; opacity: .85; }
+.nav-link:hover, .nav-link.active{ opacity: 1; color: var(--np-purple) !important; }
+
+/* Buttons */
+.btn-neon{
+  background: var(--np-purple);
+  border: 1px solid #CC57C7;
+  color: #070A0E;
+  font-weight: 700;
+  box-shadow: 0 0 18px #CC57C7;
+}
+.btn-neon:hover{ filter: brightness(1.05); transform: translateY(-1px); }
+
+.btn-outline-neon{
+  border: 1px solid #CC57C7;
+  color: var(--np-text);
+}
+.btn-outline-neon:hover{
+  background: #070A0E;
+  border-color: var(--np-purple);
+}
+
+/* Cards */
+.np-card{
+  background: #070A0E;
+  border: 1px solid #CC57C7;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #CC57C7;
+}
+.np-card .card-title{ color: var(--np-text); }
+.np-card .card-text{ color: var(--np-muted); }
+
+/* Section heading */
+.section-title{
+  font-weight: 800;
+  letter-spacing: .4px;
+}
+.section-title .dot{ color: var(--np-purple); }
+
+/* Carousel */
+.carousel-item{
+  height: 60vh;
+  min-height: 420px;
+}
+.carousel-item img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(.65) saturate(1.05);
+}
+.carousel-caption{
+  text-align: left;
+  bottom: 18%;
+}
+.caption-box{
+  max-width: 680px;
+  background: rgba(7,10,14,.55);
+  border: 1px solid #CC57C7(204,87,199,.22);
+  border-radius: 18px;
+  padding: 18px 18px;
+  backdrop-filter: blur(10px);
+}
+.caption-box h1, .caption-box h2{
+  font-weight: 900;
+}
+.caption-box strong{ color: var(--np-purple); }
+.small-note{ color: var(--np-muted); }
+
+/* Footer */
+footer{
+  border-top: 1px solid #CC57C7(204,87,199,.22);
+  color: var(--np-muted);
+}
+footer a{ color: var(--np-text); }
+footer a:hover{ color: var(--np-purple); }

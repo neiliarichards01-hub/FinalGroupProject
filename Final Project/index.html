@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaPlay | Consoles Only</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+
+      <a class="navbar-brand brand-glow fw-bold d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.jpeg" alt="NovaPlay Logo" width="42" height="42" style="border-radius: 10px;">
+        <span>NovaPlay</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#npNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="npNav">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CAROUSEL -->
+  <header id="npCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#npCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#npCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#npCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/Consoles.jpg" alt="NovaPlay hero 1">
+        <div class="carousel-caption">
+          <div class="caption-box">
+            <h1 class="mb-2"><strong>Looking for a Console?</strong></h1>
+            <p class="mb-3 small-note">Purchase the latest PlayStation, Xbox, and Nintendo consoles here.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="products.html" class="btn btn-neon">Browse Consoles</a>
+              <a href="contact.html" class="btn btn-outline-neon">Contact NovaPlay</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="img/accessories.jpg" alt="NovaPlay hero 2">
+        <div class="carousel-caption">
+          <div class="caption-box">
+            <h2 class="mb-2"><strong>Supplies for gamers who want to game!</strong></h2>
+            <p class="mb-3 small-note">Console accessories and repair kits.</p>
+            <a href="products.html" class="btn btn-neon">See What’s Available</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="img/custom.jpg" alt="NovaPlay hero 3">
+        <div class="carousel-caption">
+          <div class="caption-box">
+            <h2 class="mb-2">Upgrade your console with <strong>NovaPlay Services.</strong></h2>
+            <p class="mb-3 small-note">
+              We offer <strong>console customization</strong> (skins, accents, controller options) and
+              <strong>game installation</strong> so your system is ready to play.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="products.html" class="btn btn-neon">Shop Consoles</a>
+              <a href="contact.html" class="btn btn-outline-neon">Request a Service</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#npCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#npCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </header>
+
+  <!-- CARDS -->
+  <main class="container py-5">
+    <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-2 mb-3">
+      <div>
+        <h2 class="section-title mb-1">Featured Picks<span class="dot">.</span></h2>
+        <p class="small-note mb-0">Popular consoles.</p>
+      </div>
+      <a class="btn btn-outline-neon" href="products.html">View all products</a>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card np-card h-100">
+          <img src="img/ps5.png" class="card-img-top" alt="PlayStation 5" style="height: 210px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">PlayStation 5</h5>
+            <p class="card-text">Next-gen speed, stunning visuals, and immersive titles.</p>
+            <a href="products.html" class="btn btn-neon btn-sm">Shop PS5</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card np-card h-100">
+          <img src="img/seriesx.jpg" class="card-img-top" alt="Xbox Series X|S" style="height: 210px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Xbox Series X|S</h5>
+            <p class="card-text">Powerful performance with options for max power (series X) or compact value (series S).</p>
+            <a href="products.html" class="btn btn-neon btn-sm">Shop Xbox</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card np-card h-100">
+          <img src="img/switch.jpeg" class="card-img-top" alt="Nintendo Switch" style="height: 210px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Nintendo Switch</h5>
+            <p class="card-text">Play anywhere: handheld, tabletop, or docked. Great for family and party games.</p>
+            <a href="products.html" class="btn btn-neon btn-sm">Shop Switch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card np-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Questions</h5>
+            <p class="card-text">Have any questions? Check out our FAQ for answers.</p>
+            <a href="faq.html" class="btn btn-outline-neon btn-sm">FAQ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card np-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Fast Support</h5>
+            <p class="card-text">Questions about compatibility, bundles, or delivery? We respond quickly.</p>
+            <a href="contact.html" class="btn btn-outline-neon btn-sm">Contact support</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card np-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Services</h5>
+            <p class="card-text">Console customization and game installation so you’re ready to play immediately.</p>
+            <a href="service.html" class="btn btn-neon btn-sm">Request a Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-5">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-12 col-md-4 text-center text-md-start">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+          <img src="img/logo.jpeg" alt="NovaPlay Logo" width="48" height="48" style="border-radius: 12px;">
+          <div>
+            <div class="fw-bold fs-5">NovaPlay</div>
+            <div class="small-note">
+              Consoles • Customization • Accessories • Game setup
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 text-center">
+        <div class="fw-bold mb-2">Platforms</div>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="https://www.playstation.com" target="_blank" rel="noopener">PlayStation</a>
+          <a href="https://www.xbox.com" target="_blank" rel="noopener">Xbox</a>
+          <a href="https://www.nintendo.com" target="_blank" rel="noopener">Nintendo</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 text-center text-md-end">
+        <div class="small-note">
+          © 2025 NovaPlay
+        </div>
+        <div class="small-note">
+          All rights reserved.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>FAQ | NovaPlay</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+        crossorigin="anonymous">
+
+  <style>
+    body {
+      background-color: #070A0E;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .navbar {
+      background-color: #070A0E;
+      border-bottom: 2px solid #CC57C7;
+    }
+
+    .navbar-brand, .nav-link {
+      color: #CC57C7;
+      font-weight: bold;
+    }
+
+    .content-box {
+      background-color: #070A0E;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #CC57C7;
+    }
+
+    h2 {
+      color: #CC57C7;
+    }
+
+    .accordion-button {
+      background-color: #070A0E;
+      color: #CC57C7;
+      border: 1px solid #CC57C7;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: #CC57C7;
+      color: #070A0E;
+    }
+
+    .accordion-body {
+      background-color: #070A0E;
+      color: #ffffff;
+      border: 1px solid #CC57C7;
+    }
+
+    footer {
+      border-top: 2px solid #CC57C7;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-glow fw-bold d-flex align-items-center gap-2" href="index.html">
+        <img src="img/logo.jpeg" alt="NovaPlay Logo" width="42" height="42" style="border-radius: 10px;">
+        <span>NovaPlay</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#npNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="npNav">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutus.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+           <li class="nav-item"><a class="nav-link" href="signout.html">Sign</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!--FREQUENTLY ASKED QUESTIONS-->
+<section class="container mt-5">
+  <div class="content-box">
+    <h2 class="text-center">Frequently Asked Questions</h2>
+
+    <div class="accordion mt-4" id="faqAccordion">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            What is NovaPlay?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            NovaPlay is an online gaming console store offering the latest consoles, games, accessories, and exclusive deals for gamers.
+          </div>
+        </div>
+      </div>
+<div class="accordion mt-4" id="faqAccordion">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Which consoles do you sell?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+   <div class="accordion-body">
+          We sell major consoles including:
+          ~ PlayStation
+          ~Xbox
+          ~Nintendo
+          ~Gaming accessories
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item mt-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+           Do I need an account to purchase products?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            You can browse products without an account, but you must register or log in to make a purchase.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item mt-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+          Is my personal information secure?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes. NovaPlay takes data privacy seriously and uses secure methods to protect user information.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item mt-2">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+          How can I contact customer support?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            You can reach us via the Contact Us page, email, or phone during business hours.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+</section>
+
+<footer class="py-5">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-12 col-md-4 text-center text-md-start">
+        <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+          <img src="img/logo.jpeg" alt="NovaPlay Logo" width="48" height="48" style="border-radius: 12px;">
+          <div>
+            <div class="fw-bold fs-5">NovaPlay</div>
+            <div class="small-note">
+              Consoles • Customization • Accessories • Game setup
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 text-center">
+        <div class="fw-bold mb-2">Platforms</div>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="https://www.playstation.com" target="_blank" rel="noopener">PlayStation</a>
+          <a href="https://www.xbox.com" target="_blank" rel="noopener">Xbox</a>
+          <a href="https://www.nintendo.com" target="_blank" rel="noopener">Nintendo</a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4 text-center text-md-end">
+        <div class="small-note">
+          © 2025 NovaPlay
+        </div>
+        <div class="small-note">
+          All rights reserved.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous">
+    
+    </script>
+
+</body>
+</html>
+
